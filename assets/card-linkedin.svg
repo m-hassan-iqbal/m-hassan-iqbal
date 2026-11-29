@@ -34,7 +34,7 @@
   <!-- Middle Details -->
   <g transform="translate(80, 24)">
     <text x="0" y="16" fill="#F4F6FA" font-size="15" font-weight="700" class="font-sans">LinkedIn Network</text>
-    <text x="0" y="34" fill="#00D2FF" font-size="12" font-weight="600" class="font-mono">linkedin.com/in/m-hassan-iqbal</text>
+    <text x="0" y="34" fill="#00D2FF" font-size="12" font-weight="600" class="font-mono">linkedin.com/in/m-hassan-iqbal-</text>
   </g>
 
   <!-- Right Action Pill -->

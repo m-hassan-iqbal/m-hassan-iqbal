@@ -1,10 +1,10 @@
 <div align="center">
 
   <!-- ========================================== -->
-  <!-- 01 // ANIMATED HERO BANNER                 -->
+  <!-- HERO BANNER                                -->
   <!-- ========================================== -->
   <a href="https://github.com/m-hassan-iqbal">
-    <img src="./assets/hero-animated.gif?v=4" alt="Muhammad Hassan Iqbal - Animated AI Engineer Banner" width="100%" />
+    <img src="./assets/hero-animated.gif?v=5" alt="Muhammad Hassan Iqbal - Animated AI Engineer Banner" width="100%" />
   </a>
 
   <br /><br />
@@ -39,43 +39,28 @@
 ---
 
 <!-- ========================================== -->
-<!-- 02 // IDENTITY DOSSIER (AUTHENTIC PHOTO)   -->
+<!-- PROFESSIONAL PROFILE                       -->
 <!-- ========================================== -->
 
-## 👤 01 // Identity Dossier
-
-<table>
+<table width="100%">
   <tr>
     <td width="28%" align="center" valign="middle">
-      <img src="./assets/profile.png?v=4" width="210" style="border-radius: 18px; border: 2px solid #1E2D4A;" alt="Muhammad Hassan Iqbal" />
+      <img src="./assets/profile.png?v=5" width="200" style="border-radius: 20px; box-shadow: 0 8px 24px rgba(0,0,0,0.5);" alt="Muhammad Hassan Iqbal" />
       <br /><br />
       <b>Muhammad Hassan Iqbal</b><br />
       <sub><code>Aspiring AI Engineer</code></sub>
     </td>
-    <td width="72%" valign="middle">
-      <h3>⚡ Professional Profile</h3>
-      <table width="100%">
-        <tr>
-          <td width="28%">🎓 <b>Education</b></td>
-          <td><b>BS Computer Science</b> (Undergraduate)<br />University of Education, Multan Campus</td>
-        </tr>
-        <tr>
-          <td>🎯 <b>Career Vector</b></td>
-          <td><b>Aspiring AI Engineer</b></td>
-        </tr>
-        <tr>
-          <td>🧠 <b>Specialization</b></td>
-          <td><b>GenAI</b> &bull; <b>Agentic AI</b> &bull; <b>RAG</b></td>
-        </tr>
-        <tr>
-          <td>💻 <b>Core Stack</b></td>
-          <td><code>Python</code> &bull; <code>C++</code> &bull; <code>Streamlit</code> &bull; <code>Git</code></td>
-        </tr>
-        <tr>
-          <td>📍 <b>Location</b></td>
-          <td>Multan, Pakistan</td>
-        </tr>
-      </table>
+    <td width="72%" valign="middle" style="padding-left: 20px;">
+      <h3 style="margin-top: 0; color: #F4F6FA;">⚡ Professional Profile</h3>
+      <p style="color: #A4B0C5; line-height: 1.6; margin-bottom: 16px;">
+        Undergraduate Computer Science student at the <b>University of Education, Multan</b>. Passionate about engineering production-ready <b>Artificial Intelligence</b>, <b>Agentic Workflows</b>, and <b>Retrieval-Augmented Generation (RAG)</b> systems.
+      </p>
+      <p style="line-height: 1.8; margin-bottom: 0;">
+        🎓 &nbsp;<b>Education:</b> BS Computer Science &bull; University of Education, Multan Campus<br />
+        🧠 &nbsp;<b>Specialization:</b> GenAI &bull; Agentic AI &bull; Grounded RAG Systems<br />
+        💻 &nbsp;<b>Core Stack:</b> Python &bull; C++ &bull; Streamlit &bull; Git &bull; Prompt Architecture<br />
+        📍 &nbsp;<b>Location:</b> Multan, Pakistan
+      </p>
     </td>
   </tr>
 </table>
@@ -85,10 +70,8 @@
 ---
 
 <!-- ========================================== -->
-<!-- 03 // GITHUB ACTIVITY & STREAK ANIMATION   -->
+<!-- GITHUB ACTIVITY DASHBOARD                  -->
 <!-- ========================================== -->
-
-## 📊 02 // GitHub Activity & Consistency
 
 <table width="100%">
   <tr>
@@ -110,27 +93,35 @@
 ---
 
 <!-- ========================================== -->
-<!-- 04 // LET'S CONNECT (CLICKABLE BACKGROUNDS)-->
+<!-- TRANSMISSION & NETWORK HUB                 -->
 <!-- ========================================== -->
 
-## 📡 03 // Let's Connect
-
-<table width="100%">
+<table width="100%" style="border: none;">
   <tr>
-    <td width="33%" align="center" valign="middle">
+    <td width="33%" align="center" valign="middle" style="padding: 6px;">
       <a href="https://github.com/m-hassan-iqbal" target="_blank">
-        <img src="./assets/card-github.svg?v=4" width="100%" alt="GitHub Profile" />
+        <img src="./assets/card-github.svg?v=5" width="100%" alt="GitHub Profile" />
       </a>
     </td>
-    <td width="33%" align="center" valign="middle">
+    <td width="33%" align="center" valign="middle" style="padding: 6px;">
       <a href="mailto:infoohashmi@gmail.com">
-        <img src="./assets/card-email.svg?v=4" width="100%" alt="Direct Email" />
+        <img src="./assets/card-email.svg?v=5" width="100%" alt="Direct Email" />
       </a>
     </td>
-    <td width="33%" align="center" valign="middle">
-      <a href="https://linkedin.com/in/m-hassan-iqbal" target="_blank">
-        <img src="./assets/card-linkedin.svg?v=4" width="100%" alt="LinkedIn Network" />
+    <td width="33%" align="center" valign="middle" style="padding: 6px;">
+      <a href="https://www.linkedin.com/in/m-hassan-iqbal-/" target="_blank">
+        <img src="./assets/card-linkedin.svg?v=5" width="100%" alt="LinkedIn Network" />
       </a>
+    </td>
+  </tr>
+</table>
+
+<br />
+
+<table align="center" width="85%">
+  <tr>
+    <td align="center">
+      <b>Open for Collaboration:</b> Practical RAG Pipelines &bull; Applied AI Projects &bull; Open-Source Python &bull; CS Coursework
     </td>
   </tr>
 </table>
@@ -140,7 +131,7 @@
 ---
 
 <!-- ========================================== -->
-<!-- 05 // CLOSING BRANDED FOOTER               -->
+<!-- CLOSING BRANDED FOOTER                     -->
 <!-- ========================================== -->
 
 <div align="center">
