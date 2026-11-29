@@ -4,7 +4,7 @@
   <!-- HERO BANNER                                -->
   <!-- ========================================== -->
   <a href="https://github.com/m-hassan-iqbal">
-    <img src="./assets/hero-animated.gif?v=5" alt="Muhammad Hassan Iqbal - Animated AI Engineer Banner" width="100%" />
+    <img src="./assets/hero-animated.gif?v=6" alt="Muhammad Hassan Iqbal - Animated AI Engineer Banner" width="100%" />
   </a>
 
   <br /><br />
@@ -45,7 +45,7 @@
 <table width="100%">
   <tr>
     <td width="28%" align="center" valign="middle">
-      <img src="./assets/profile.png?v=5" width="200" style="border-radius: 20px; box-shadow: 0 8px 24px rgba(0,0,0,0.5);" alt="Muhammad Hassan Iqbal" />
+      <img src="./assets/profile.png?v=6" width="200" style="border-radius: 20px; box-shadow: 0 8px 24px rgba(0,0,0,0.5);" alt="Muhammad Hassan Iqbal" />
       <br /><br />
       <b>Muhammad Hassan Iqbal</b><br />
       <sub><code>Aspiring AI Engineer</code></sub>
@@ -100,17 +100,17 @@
   <tr>
     <td width="33%" align="center" valign="middle" style="padding: 6px;">
       <a href="https://github.com/m-hassan-iqbal" target="_blank">
-        <img src="./assets/card-github.svg?v=5" width="100%" alt="GitHub Profile" />
+        <img src="./assets/card-github.svg?v=6" width="100%" alt="GitHub Profile" />
       </a>
     </td>
     <td width="33%" align="center" valign="middle" style="padding: 6px;">
       <a href="mailto:infoohashmi@gmail.com">
-        <img src="./assets/card-email.svg?v=5" width="100%" alt="Direct Email" />
+        <img src="./assets/card-email.svg?v=6" width="100%" alt="Direct Email" />
       </a>
     </td>
     <td width="33%" align="center" valign="middle" style="padding: 6px;">
       <a href="https://www.linkedin.com/in/m-hassan-iqbal-/" target="_blank">
-        <img src="./assets/card-linkedin.svg?v=5" width="100%" alt="LinkedIn Network" />
+        <img src="./assets/card-linkedin.svg?v=6" width="100%" alt="LinkedIn Network" />
       </a>
     </td>
   </tr>
@@ -118,13 +118,9 @@
 
 <br />
 
-<table align="center" width="85%">
-  <tr>
-    <td align="center">
-      <b>Open for Collaboration:</b> Practical RAG Pipelines &bull; Applied AI Projects &bull; Open-Source Python &bull; CS Coursework
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="./assets/collaboration-banner.svg?v=6" width="100%" alt="Open for Collaboration" />
+</div>
 
 <br />
 
