@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" width="100%" height="100%">
+  <defs>
+    <linearGradient id="about-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B16"/>
+      <stop offset="100%" stop-color="#0D1629"/>
+    </linearGradient>
+
+    <linearGradient id="card-grad-1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111B2D"/>
+      <stop offset="100%" stop-color="#0A1020"/>
+    </linearGradient>
+
+    <linearGradient id="stroke-blue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#247BFF" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#1E2D4A" stop-opacity="0.3"/>
+    </linearGradient>
+
+    <linearGradient id="stroke-crimson" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF354F" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#1E2D4A" stop-opacity="0.3"/>
+    </linearGradient>
+
+    <linearGradient id="stroke-cyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D2FF" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#1E2D4A" stop-opacity="0.3"/>
+    </linearGradient>
+
+    <pattern id="dot-pattern" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="0.8" fill="#1E2D4A" fill-opacity="0.4"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .font-sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .font-mono { font-family: 'SF Mono', Consolas, 'Liberation Mono', Menlo, Courier, monospace; }
+  </style>
+
+  <!-- Container -->
+  <rect width="960" height="330" rx="16" fill="url(#about-bg)" stroke="#1E2D4A" stroke-width="1.2"/>
+  <rect width="960" height="330" rx="16" fill="url(#dot-pattern)"/>
+
+  <!-- Header Banner -->
+  <g transform="translate(36, 42)">
+    <text x="0" y="0" fill="#247BFF" font-size="12" font-weight="700" class="font-mono" letter-spacing="2">02 // CORE DIMENSIONS</text>
+    <text x="0" y="24" fill="#F4F6FA" font-size="20" font-weight="700" class="font-sans">Academic Foundation &amp; Technical Mission</text>
+  </g>
+
+  <!-- THREE INTERACTIVE INTEREST CARDS -->
+
+  <!-- CARD 1: ACADEMIC FOUNDATION -->
+  <g transform="translate(36, 95)">
+    <rect width="276" height="195" rx="12" fill="url(#card-grad-1)" stroke="url(#stroke-blue)" stroke-width="1.2"/>
+    
+    <!-- Top Icon Badge -->
+    <rect x="20" y="20" width="38" height="38" rx="8" fill="#0C1424" stroke="#247BFF" stroke-width="1"/>
+    <!-- Graduation Cap / Foundation Icon -->
+    <path d="M 28 36 L 39 30 L 50 36 L 39 42 Z" fill="#247BFF"/>
+    <path d="M 32 39.5 L 32 46 C 32 48.5 46 48.5 46 46 L 46 39.5" fill="none" stroke="#247BFF" stroke-width="1.5"/>
+
+    <text x="68" y="34" fill="#247BFF" font-size="10" font-weight="700" class="font-mono" letter-spacing="1">ACADEMICS</text>
+    <text x="68" y="50" fill="#F4F6FA" font-size="14" font-weight="700" class="font-sans">BS Computer Science</text>
+
+    <!-- Divider -->
+    <line x1="20" y1="72" x2="256" y2="72" stroke="#1E2D4A" stroke-width="1"/>
+
+    <!-- Text content -->
+    <text x="20" y="96" fill="#A4B0C5" font-size="12" class="font-sans">
+      <tspan x="20" dy="0">University of Education, Multan.</tspan>
+      <tspan x="20" dy="20">Rigorous coursework in Data Structures,</tspan>
+      <tspan x="20" dy="18">Algorithms, Object-Oriented Design,</tspan>
+      <tspan x="20" dy="18">and Computer Systems foundations.</tspan>
+    </text>
+
+    <!-- Bottom Tag -->
+    <rect x="20" y="160" width="130" height="20" rx="4" fill="#0A1020" stroke="#1E2D4A" stroke-width="0.8"/>
+    <text x="28" y="174" fill="#247BFF" font-size="10" font-weight="600" class="font-mono">UE Multan Campus</text>
+  </g>
+
+  <!-- CARD 2: AI & LLM INNOVATION -->
+  <g transform="translate(342, 95)">
+    <rect width="276" height="195" rx="12" fill="url(#card-grad-1)" stroke="url(#stroke-crimson)" stroke-width="1.2"/>
+    
+    <!-- Top Icon Badge -->
+    <rect x="20" y="20" width="38" height="38" rx="8" fill="#0C1424" stroke="#FF354F" stroke-width="1"/>
+    <!-- Neural Network / Spark Icon -->
+    <circle cx="32" cy="39" r="3" fill="#FF354F"/>
+    <circle cx="46" cy="32" r="3" fill="#FF354F"/>
+    <circle cx="46" cy="46" r="3" fill="#FF354F"/>
+    <line x1="32" y1="39" x2="46" y2="32" stroke="#FF354F" stroke-width="1.2"/>
+    <line x1="32" y1="39" x2="46" y2="46" stroke="#FF354F" stroke-width="1.2"/>
+
+    <text x="68" y="34" fill="#FF354F" font-size="10" font-weight="700" class="font-mono" letter-spacing="1">AI DIRECTION</text>
+    <text x="68" y="50" fill="#F4F6FA" font-size="14" font-weight="700" class="font-sans">RAG &amp; Agentic Systems</text>
+
+    <!-- Divider -->
+    <line x1="20" y1="72" x2="256" y2="72" stroke="#1E2D4A" stroke-width="1"/>
+
+    <!-- Text content -->
+    <text x="20" y="96" fill="#A4B0C5" font-size="12" class="font-sans">
+      <tspan x="20" dy="0">Specializing in grounded RAG pipelines,</tspan>
+      <tspan x="20" dy="20">vector semantic indexing with FAISS,</tspan>
+      <tspan x="20" dy="18">Sentence-Transformers, and prompt</tspan>
+      <tspan x="20" dy="18">orchestration with Groq &amp; LLaMA.</tspan>
+    </text>
+
+    <!-- Bottom Tag -->
+    <rect x="20" y="160" width="138" height="20" rx="4" fill="#0A1020" stroke="#1E2D4A" stroke-width="0.8"/>
+    <text x="28" y="174" fill="#FF354F" font-size="10" font-weight="600" class="font-mono">Applied GenAI &bull; LLMs</text>
+  </g>
+
+  <!-- CARD 3: PRACTICAL SOFTWARE CRAFT -->
+  <g transform="translate(648, 95)">
+    <rect width="276" height="195" rx="12" fill="url(#card-grad-1)" stroke="url(#stroke-cyan)" stroke-width="1.2"/>
+    
+    <!-- Top Icon Badge -->
+    <rect x="20" y="20" width="38" height="38" rx="8" fill="#0C1424" stroke="#00D2FF" stroke-width="1"/>
+    <!-- Terminal / CLI Icon -->
+    <rect x="27" y="30" width="24" height="18" rx="3" fill="none" stroke="#00D2FF" stroke-width="1.5"/>
+    <path d="M 31 36 L 35 39 L 31 42" stroke="#00D2FF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <line x1="37" y1="42" x2="43" y2="42" stroke="#00D2FF" stroke-width="1.5" stroke-linecap="round"/>
+
+    <text x="68" y="34" fill="#00D2FF" font-size="10" font-weight="700" class="font-mono" letter-spacing="1">ENGINEERING</text>
+    <text x="68" y="50" fill="#F4F6FA" font-size="14" font-weight="700" class="font-sans">Practical Applications</text>
+
+    <!-- Divider -->
+    <line x1="20" y1="72" x2="256" y2="72" stroke="#1E2D4A" stroke-width="1"/>
+
+    <!-- Text content -->
+    <text x="20" y="96" fill="#A4B0C5" font-size="12" class="font-sans">
+      <tspan x="20" dy="0">Building clean, usable Python applications</tspan>
+      <tspan x="20" dy="20">deployed to Streamlit Cloud. Focused on</tspan>
+      <tspan x="20" dy="18">modular architecture, document parsing,</tspan>
+      <tspan x="20" dy="18">clean Git commits, and real utility.</tspan>
+    </text>
+
+    <!-- Bottom Tag -->
+    <rect x="20" y="160" width="138" height="20" rx="4" fill="#0A1020" stroke="#1E2D4A" stroke-width="0.8"/>
+    <text x="28" y="174" fill="#00D2FF" font-size="10" font-weight="600" class="font-mono">Python &bull; Streamlit Cloud</text>
+  </g>
+</svg>

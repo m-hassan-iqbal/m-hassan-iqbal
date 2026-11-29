@@ -1,0 +1,245 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="100%" height="100%">
+  <defs>
+    <linearGradient id="stack-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B16"/>
+      <stop offset="50%" stop-color="#0A1020"/>
+      <stop offset="100%" stop-color="#0D1629"/>
+    </linearGradient>
+
+    <linearGradient id="panel-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111B2D"/>
+      <stop offset="100%" stop-color="#0A1020"/>
+    </linearGradient>
+
+    <pattern id="stack-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#16233B" stroke-width="0.7" stroke-opacity="0.3"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .font-sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .font-mono { font-family: 'SF Mono', Consolas, 'Liberation Mono', Menlo, Courier, monospace; }
+  </style>
+
+  <!-- Container -->
+  <rect width="960" height="480" rx="16" fill="url(#stack-bg)" stroke="#1E2D4A" stroke-width="1.2"/>
+  <rect width="960" height="480" rx="16" fill="url(#stack-grid)"/>
+
+  <!-- Header Section -->
+  <g transform="translate(40, 42)">
+    <text x="0" y="0" fill="#247BFF" font-size="12" font-weight="700" class="font-mono" letter-spacing="2">03 // TECHNOLOGY UNIVERSE</text>
+    <text x="0" y="26" fill="#F4F6FA" font-size="22" font-weight="700" class="font-sans">Verified Technical Stack &amp; Tooling</text>
+    <text x="0" y="48" fill="#A4B0C5" font-size="13" class="font-sans">Grounded in actual project implementations: StudyRAG AI, AI Resume Analyzer &amp; university lab systems.</text>
+  </g>
+
+  <!-- 6 CATEGORY PANELS (2 rows x 3 columns) -->
+
+  <!-- ROW 1, COL 1: PROGRAMMING LANGUAGES -->
+  <g transform="translate(40, 115)">
+    <rect width="276" height="155" rx="10" fill="url(#panel-bg)" stroke="#1E2D4A" stroke-width="1"/>
+    <!-- Category header -->
+    <rect x="14" y="14" width="8" height="8" rx="2" fill="#247BFF"/>
+    <text x="28" y="22" fill="#F4F6FA" font-size="12" font-weight="700" class="font-mono">LANGUAGES</text>
+    
+    <!-- Item 1: Python -->
+    <g transform="translate(14, 40)">
+      <rect width="248" height="32" rx="6" fill="#0C1424" stroke="#1E2D4A" stroke-width="0.8"/>
+      <!-- Python Icon / Logo vector -->
+      <path d="M 24 10 L 32 10 A 4 4 0 0 1 36 14 L 36 19 L 28 19 L 28 21 L 38 21 A 3 3 0 0 0 41 18 L 41 13 A 4 4 0 0 0 37 9 L 24 9 Z" fill="#3776AB"/>
+      <path d="M 31 26 L 23 26 A 4 4 0 0 1 19 22 L 19 17 L 27 17 L 27 15 L 17 15 A 3 3 0 0 0 14 18 L 14 23 A 4 4 0 0 0 18 27 L 31 27 Z" fill="#FFD43B"/>
+      <circle cx="24" cy="13" r="1" fill="#FFFFFF"/>
+      <circle cx="31" cy="23" r="1" fill="#FFFFFF"/>
+      <text x="50" y="21" fill="#F4F6FA" font-size="12" font-weight="600" class="font-sans">Python</text>
+      <text x="238" y="20" fill="#247BFF" font-size="10" font-weight="600" text-anchor="end" class="font-mono">Core Daily</text>
+    </g>
+
+    <!-- Item 2: C++ -->
+    <g transform="translate(14, 78)">
+      <rect width="248" height="32" rx="6" fill="#0C1424" stroke="#1E2D4A" stroke-width="0.8"/>
+      <!-- C++ simple mark -->
+      <circle cx="26" cy="16" r="9" fill="#00599C"/>
+      <text x="26" y="20" fill="#FFFFFF" font-size="10" font-weight="800" text-anchor="middle" class="font-sans">C</text>
+      <text x="50" y="21" fill="#F4F6FA" font-size="12" font-weight="600" class="font-sans">C / C++</text>
+      <text x="238" y="20" fill="#A4B0C5" font-size="10" font-weight="600" text-anchor="end" class="font-mono">CS Foundation</text>
+    </g>
+
+    <!-- Item 3: Bash / Shell -->
+    <g transform="translate(14, 116)">
+      <rect width="248" height="30" rx="6" fill="#0C1424" stroke="#1E2D4A" stroke-width="0.8"/>
+      <text x="26" y="19" fill="#00D2FF" font-size="11" font-weight="700" class="font-mono">$_</text>
+      <text x="50" y="20" fill="#F4F6FA" font-size="11" font-weight="600" class="font-sans">Bash / Shell &amp; Git</text>
+      <text x="238" y="19" fill="#A4B0C5" font-size="10" font-weight="600" text-anchor="end" class="font-mono">CLI / Scripting</text>
+    </g>
+  </g>
+
+  <!-- ROW 1, COL 2: AI & MACHINE LEARNING -->
+  <g transform="translate(342, 115)">
+    <rect width="276" height="155" rx="10" fill="url(#panel-bg)" stroke="#1E2D4A" stroke-width="1"/>
+    <!-- Header -->
+    <rect x="14" y="14" width="8" height="8" rx="2" fill="#FF354F"/>
+    <text x="28" y="22" fill="#F4F6FA" font-size="12" font-weight="700" class="font-mono">AI &amp; MACHINE LEARNING</text>
+    
+    <!-- Item 1: Sentence-Transformers -->
+    <g transform="translate(14, 40)">
+      <rect width="248" height="32" rx="6" fill="#0C1424" stroke="#1E2D4A" stroke-width="0.8"/>
+      <circle cx="26" cy="16" r="8" fill="#FF354F" fill-opacity="0.2" stroke="#FF354F" stroke-width="1"/>
+      <text x="26" y="20" fill="#FF354F" font-size="11" font-weight="700" text-anchor="middle" class="font-mono">&gt;&lt;</text>
+      <text x="48" y="21" fill="#F4F6FA" font-size="12" font-weight="600" class="font-sans">sentence-transformers</text>
+      <text x="238" y="20" fill="#FF354F" font-size="10" font-weight="600" text-anchor="end" class="font-mono">all-MiniLM</text>
+    </g>
+
+    <!-- Item 2: NumPy & Math -->
+    <g transform="translate(14, 78)">
+      <rect width="248" height="32" rx="6" fill="#0C1424" stroke="#1E2D4A" stroke-width="0.8"/>
+      <rect x="18" y="8" width="16" height="16" rx="3" fill="#4DABCF"/>
+      <text x="26" y="20" fill="#070B16" font-size="10" font-weight="800" text-anchor="middle" class="font-mono">NP</text>
+      <text x="48" y="21" fill="#F4F6FA" font-size="12" font-weight="600" class="font-sans">NumPy &amp; PyTorch</text>
+      <text x="238" y="20" fill="#A4B0C5" font-size="10" font-weight="600" text-anchor="end" class="font-mono">Tensors / Math</text>
+    </g>
+
+    <!-- Item 3: Vector Math & Cosine Sim -->
+    <g transform="translate(14, 116)">
+      <rect width="248" height="30" rx="6" fill="#0C1424" stroke="#1E2D4A" stroke-width="0.8"/>
+      <text x="26" y="19" fill="#00D2FF" font-size="11" font-weight="700" text-anchor="middle" class="font-mono">&theta;</text>
+      <text x="48" y="20" fill="#F4F6FA" font-size="11" font-weight="600" class="font-sans">Cosine Similarity &amp; Stats</text>
+      <text x="238" y="19" fill="#A4B0C5" font-size="10" font-weight="600" text-anchor="end" class="font-mono">Semantic Math</text>
+    </g>
+  </g>
+
+  <!-- ROW 1, COL 3: GENAI & LLM ORCHESTRATION -->
+  <g transform="translate(644, 115)">
+    <rect width="276" height="155" rx="10" fill="url(#panel-bg)" stroke="#1E2D4A" stroke-width="1"/>
+    <!-- Header -->
+    <rect x="14" y="14" width="8" height="8" rx="2" fill="#00D2FF"/>
+    <text x="28" y="22" fill="#F4F6FA" font-size="12" font-weight="700" class="font-mono">GENAI &amp; LLM INFERENCE</text>
+    
+    <!-- Item 1: Groq API -->
+    <g transform="translate(14, 40)">
+      <rect width="248" height="32" rx="6" fill="#0C1424" stroke="#1E2D4A" stroke-width="0.8"/>
+      <rect x="18" y="8" width="16" height="16" rx="3" fill="#F55036"/>
+      <text x="26" y="20" fill="#FFFFFF" font-size="9" font-weight="800" text-anchor="middle" class="font-sans">G</text>
+      <text x="48" y="21" fill="#F4F6FA" font-size="12" font-weight="600" class="font-sans">Groq Cloud API</text>
+      <text x="238" y="20" fill="#00D2FF" font-size="10" font-weight="600" text-anchor="end" class="font-mono">LPUs / Fast</text>
+    </g>
+
+    <!-- Item 2: LLaMA 3.3 Series -->
+    <g transform="translate(14, 78)">
+      <rect width="248" height="32" rx="6" fill="#0C1424" stroke="#1E2D4A" stroke-width="0.8"/>
+      <circle cx="26" cy="16" r="8" fill="#0467DF"/>
+      <text x="26" y="20" fill="#FFFFFF" font-size="10" font-weight="700" text-anchor="middle" class="font-sans">M</text>
+      <text x="48" y="21" fill="#F4F6FA" font-size="12" font-weight="600" class="font-sans">LLaMA 3.3 70B</text>
+      <text x="238" y="20" fill="#A4B0C5" font-size="10" font-weight="600" text-anchor="end" class="font-mono">Versatile</text>
+    </g>
+
+    <!-- Item 3: RAG Grounding -->
+    <g transform="translate(14, 116)">
+      <rect width="248" height="30" rx="6" fill="#0C1424" stroke="#1E2D4A" stroke-width="0.8"/>
+      <text x="26" y="19" fill="#00E599" font-size="10" font-weight="700" text-anchor="middle" class="font-mono">&#x2714;</text>
+      <text x="48" y="20" fill="#F4F6FA" font-size="11" font-weight="600" class="font-sans">Anti-Hallucination Guardrails</text>
+      <text x="238" y="19" fill="#00E599" font-size="10" font-weight="600" text-anchor="end" class="font-mono">Verified</text>
+    </g>
+  </g>
+
+  <!-- ROW 2, COL 1: VECTOR RETRIEVAL & INDEXING -->
+  <g transform="translate(40, 290)">
+    <rect width="276" height="155" rx="10" fill="url(#panel-bg)" stroke="#1E2D4A" stroke-width="1"/>
+    <!-- Header -->
+    <rect x="14" y="14" width="8" height="8" rx="2" fill="#247BFF"/>
+    <text x="28" y="22" fill="#F4F6FA" font-size="12" font-weight="700" class="font-mono">VECTOR &amp; SEARCH</text>
+    
+    <!-- Item 1: FAISS -->
+    <g transform="translate(14, 40)">
+      <rect width="248" height="32" rx="6" fill="#0C1424" stroke="#1E2D4A" stroke-width="0.8"/>
+      <rect x="18" y="8" width="16" height="16" rx="3" fill="#008080"/>
+      <text x="26" y="20" fill="#FFFFFF" font-size="9" font-weight="800" text-anchor="middle" class="font-mono">FS</text>
+      <text x="48" y="21" fill="#F4F6FA" font-size="12" font-weight="600" class="font-sans">FAISS Vector Index</text>
+      <text x="238" y="20" fill="#247BFF" font-size="10" font-weight="600" text-anchor="end" class="font-mono">IndexFlatIP</text>
+    </g>
+
+    <!-- Item 2: Hybrid Retrieval -->
+    <g transform="translate(14, 78)">
+      <rect width="248" height="32" rx="6" fill="#0C1424" stroke="#1E2D4A" stroke-width="0.8"/>
+      <circle cx="26" cy="16" r="8" fill="#1E2D4A"/>
+      <text x="26" y="20" fill="#247BFF" font-size="10" font-weight="800" text-anchor="middle" class="font-mono">%</text>
+      <text x="48" y="21" fill="#F4F6FA" font-size="12" font-weight="600" class="font-sans">Hybrid Vector + Lexical</text>
+      <text x="238" y="20" fill="#A4B0C5" font-size="10" font-weight="600" text-anchor="end" class="font-mono">70/30 Fusion</text>
+    </g>
+
+    <!-- Item 3: Chunking & Metadata -->
+    <g transform="translate(14, 116)">
+      <rect width="248" height="30" rx="6" fill="#0C1424" stroke="#1E2D4A" stroke-width="0.8"/>
+      <text x="26" y="19" fill="#A4B0C5" font-size="11" font-weight="700" text-anchor="middle" class="font-mono">#</text>
+      <text x="48" y="20" fill="#F4F6FA" font-size="11" font-weight="600" class="font-sans">Sliding Window Chunking</text>
+      <text x="238" y="19" fill="#A4B0C5" font-size="10" font-weight="600" text-anchor="end" class="font-mono">Overlap</text>
+    </g>
+  </g>
+
+  <!-- ROW 2, COL 2: DOCUMENT & DATA PARSING -->
+  <g transform="translate(342, 290)">
+    <rect width="276" height="155" rx="10" fill="url(#panel-bg)" stroke="#1E2D4A" stroke-width="1"/>
+    <!-- Header -->
+    <rect x="14" y="14" width="8" height="8" rx="2" fill="#FF354F"/>
+    <text x="28" y="22" fill="#F4F6FA" font-size="12" font-weight="700" class="font-mono">DOCUMENT PROCESSING</text>
+    
+    <!-- Item 1: PyPDF -->
+    <g transform="translate(14, 40)">
+      <rect width="248" height="32" rx="6" fill="#0C1424" stroke="#1E2D4A" stroke-width="0.8"/>
+      <rect x="18" y="8" width="16" height="16" rx="3" fill="#E24A4A"/>
+      <text x="26" y="20" fill="#FFFFFF" font-size="9" font-weight="800" text-anchor="middle" class="font-mono">PDF</text>
+      <text x="48" y="21" fill="#F4F6FA" font-size="12" font-weight="600" class="font-sans">pypdf</text>
+      <text x="238" y="20" fill="#FF354F" font-size="10" font-weight="600" text-anchor="end" class="font-mono">Page Ingest</text>
+    </g>
+
+    <!-- Item 2: python-docx -->
+    <g transform="translate(14, 78)">
+      <rect width="248" height="32" rx="6" fill="#0C1424" stroke="#1E2D4A" stroke-width="0.8"/>
+      <rect x="18" y="8" width="16" height="16" rx="3" fill="#2B579A"/>
+      <text x="26" y="20" fill="#FFFFFF" font-size="9" font-weight="800" text-anchor="middle" class="font-mono">DOC</text>
+      <text x="48" y="21" fill="#F4F6FA" font-size="12" font-weight="600" class="font-sans">python-docx</text>
+      <text x="238" y="20" fill="#A4B0C5" font-size="10" font-weight="600" text-anchor="end" class="font-mono">Paragraphs</text>
+    </g>
+
+    <!-- Item 3: Hash deduplication -->
+    <g transform="translate(14, 116)">
+      <rect width="248" height="30" rx="6" fill="#0C1424" stroke="#1E2D4A" stroke-width="0.8"/>
+      <text x="26" y="19" fill="#00D2FF" font-size="10" font-weight="700" text-anchor="middle" class="font-mono">256</text>
+      <text x="48" y="20" fill="#F4F6FA" font-size="11" font-weight="600" class="font-sans">SHA-256 Deduplication</text>
+      <text x="238" y="19" fill="#A4B0C5" font-size="10" font-weight="600" text-anchor="end" class="font-mono">Integrity</text>
+    </g>
+  </g>
+
+  <!-- ROW 2, COL 3: FRAMEWORKS & DEPLOYMENT -->
+  <g transform="translate(644, 290)">
+    <rect width="276" height="155" rx="10" fill="url(#panel-bg)" stroke="#1E2D4A" stroke-width="1"/>
+    <!-- Header -->
+    <rect x="14" y="14" width="8" height="8" rx="2" fill="#00D2FF"/>
+    <text x="28" y="22" fill="#F4F6FA" font-size="12" font-weight="700" class="font-mono">DEV TOOLS &amp; CLOUD</text>
+    
+    <!-- Item 1: Streamlit -->
+    <g transform="translate(14, 40)">
+      <rect width="248" height="32" rx="6" fill="#0C1424" stroke="#1E2D4A" stroke-width="0.8"/>
+      <rect x="18" y="8" width="16" height="16" rx="3" fill="#FF4B4B"/>
+      <text x="26" y="20" fill="#FFFFFF" font-size="9" font-weight="800" text-anchor="middle" class="font-sans">ST</text>
+      <text x="48" y="21" fill="#F4F6FA" font-size="12" font-weight="600" class="font-sans">Streamlit &amp; Cloud</text>
+      <text x="238" y="20" fill="#FF4B4B" font-size="10" font-weight="600" text-anchor="end" class="font-mono">Live Apps</text>
+    </g>
+
+    <!-- Item 2: Git & GitHub -->
+    <g transform="translate(14, 78)">
+      <rect width="248" height="32" rx="6" fill="#0C1424" stroke="#1E2D4A" stroke-width="0.8"/>
+      <circle cx="26" cy="16" r="8" fill="#F05032"/>
+      <text x="26" y="20" fill="#FFFFFF" font-size="10" font-weight="800" text-anchor="middle" class="font-sans">&lt;&gt;</text>
+      <text x="48" y="21" fill="#F4F6FA" font-size="12" font-weight="600" class="font-sans">Git &amp; GitHub</text>
+      <text x="238" y="20" fill="#A4B0C5" font-size="10" font-weight="600" text-anchor="end" class="font-mono">Version Ctrl</text>
+    </g>
+
+    <!-- Item 3: VS Code -->
+    <g transform="translate(14, 116)">
+      <rect width="248" height="30" rx="6" fill="#0C1424" stroke="#1E2D4A" stroke-width="0.8"/>
+      <rect x="18" y="7" width="16" height="16" rx="3" fill="#007ACC"/>
+      <text x="26" y="19" fill="#FFFFFF" font-size="9" font-weight="800" text-anchor="middle" class="font-mono">VS</text>
+      <text x="48" y="20" fill="#F4F6FA" font-size="11" font-weight="600" class="font-sans">VS Code &amp; Linux</text>
+      <text x="238" y="19" fill="#A4B0C5" font-size="10" font-weight="600" text-anchor="end" class="font-mono">Workspace</text>
+    </g>
+  </g>
+</svg>
