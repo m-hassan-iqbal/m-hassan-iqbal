@@ -1,30 +1,37 @@
 <div align="center">
 
   <!-- ========================================== -->
-  <!-- 01 // HERO BANNER                          -->
+  <!-- 01 // ANIMATED HERO BANNER                 -->
   <!-- ========================================== -->
   <a href="https://github.com/m-hassan-iqbal">
-    <img src="./assets/hero.svg?v=1" alt="Muhammad Hassan Iqbal - Aspiring AI Engineer Hero Banner" width="100%" />
+    <img src="./assets/hero-animated.gif?v=2" alt="Muhammad Hassan Iqbal - Animated AI Engineer Banner" width="100%" />
   </a>
 
-</div>
+  <br /><br />
 
-<br />
+  <!-- Animated Typing Tagline & Quick Badges -->
+  <a href="https://github.com/m-hassan-iqbal">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2500&pause=800&color=247BFF&center=true&vCenter=true&width=620&lines=BSCS+Student+%40+University+of+Education%2C+Multan;Aspiring+AI+Engineer+%7C+Python+%26+Generative+AI;Building+Subject-Aware+RAG+%26+Agentic+Workflows;Zero-Hallucination+Vector+Intelligence" alt="Animated Typing Headline" />
+  </a>
 
-<!-- Quick Status Pills -->
-<div align="center">
+  <br /><br />
+
   <a href="https://github.com/m-hassan-iqbal">
     <img src="https://img.shields.io/badge/Identity-Developer%20Dossier-0A1020?style=for-the-badge&logo=github&logoColor=247BFF&labelColor=070B16" alt="Identity Dossier" />
   </a>
+  &nbsp;
   <a href="https://github.com/m-hassan-iqbal?tab=repositories">
     <img src="https://img.shields.io/badge/Status-Active%20Builder-0A1020?style=for-the-badge&logo=python&logoColor=00E599&labelColor=070B16" alt="Active Builder" />
   </a>
+  &nbsp;
   <a href="https://github.com/m-hassan-iqbal/StudyRAG_AI">
     <img src="https://img.shields.io/badge/Focus-GenAI%20%26%20RAG-0A1020?style=for-the-badge&logo=fastapi&logoColor=FF354F&labelColor=070B16" alt="Focus: GenAI and RAG" />
   </a>
+  &nbsp;
   <a href="mailto:infoohashmi@gmail.com">
-    <img src="https://img.shields.io/badge/Comms-Multan%2C%20PK-0A1020?style=for-the-badge&logo=google-maps&logoColor=00D2FF&labelColor=070B16" alt="Location Multan" />
+    <img src="https://img.shields.io/badge/Location-Multan%2C%20PK-0A1020?style=for-the-badge&logo=google-maps&logoColor=00D2FF&labelColor=070B16" alt="Location Multan" />
   </a>
+
 </div>
 
 <br />
@@ -32,65 +39,102 @@
 ---
 
 <!-- ========================================== -->
-<!-- 02 // ABOUT ME                             -->
+<!-- 02 // VISUAL IDENTITY & ABOUT ME           -->
 <!-- ========================================== -->
 
-## 👤 01 // About Me
-
-> **"Bridging core computer science foundations with applied machine learning and agentic AI architectures."**
-
-I am **Muhammad Hassan Iqbal**, an undergraduate Computer Science student at the **University of Education, Multan Campus, Pakistan**, actively working toward becoming an **AI Engineer**. 
-
-My technical journey centers on understanding how algorithms function under the hood—from fundamental data structures and discrete mathematics to modern vector retrieval pipelines and LLM inference engines. Rather than treating AI as a black box, I focus on building transparent, grounded applications that solve real academic and operational problems.
-
-<div align="center">
-  <img src="./assets/about-life.svg?v=1" alt="About Muhammad Hassan Iqbal - Academic and AI Dimensions" width="100%" />
-</div>
-
-<br />
-
-### 🔭 What Drives My Work:
-* **Anti-Hallucination Architectures:** Designing strict retrieval guardrails (such as hybrid vector and lexical fusion) so that AI assistants only answer from verified source documents.
-* **Document Intelligence:** Ingesting complex multi-format materials (PDF, DOCX) and preserving exact page references and paragraph structures.
-* **Practical AI Engineering:** Deploying end-to-end Python applications with Streamlit Cloud, containerization best practices, and clean Git workflows.
-
-<br />
-
----
-
-<!-- ========================================== -->
-<!-- 03 // CURRENT LEARNING FOCUS               -->
-<!-- ========================================== -->
-
-## 🎯 02 // Current Learning Focus
-
-My roadmap is focused on deliberate technical mastery across foundational and modern AI disciplines:
+## 👤 01 // Identity Dossier
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <h4>🧠 AI &amp; Generative Systems</h4>
+    <td width="32%" align="center" valign="middle">
+      <img src="./assets/id.png?v=2" width="230" alt="Muhammad Hassan Iqbal" />
+      <br />
+      <b>Muhammad Hassan Iqbal</b><br />
+      <sub><code>Aspiring AI Engineer</code></sub>
+    </td>
+    <td width="68%" valign="middle">
+      <h3>⚡ Bridging CS Foundations with Practical AI</h3>
+      <p>
+        I am an undergraduate Computer Science student at the <b>University of Education, Multan Campus</b>. My mission is building reliable, grounded AI applications rather than black-box toys.
+      </p>
       <ul>
-        <li><b>RAG Pipelines:</b> Chunking strategies, sliding window overlaps, and semantic grounding.</li>
-        <li><b>Vector Search:</b> Dense embeddings using <code>sentence-transformers</code> (MiniLM) and FAISS indexing.</li>
-        <li><b>LLM Orchestration:</b> Fast inference with Groq LPUs and Meta LLaMA 3.3 models.</li>
+        <li>🎓 <b>Academic Track:</b> BS Computer Science (Data Structures, Algorithms, Discrete Math)</li>
+        <li>🧠 <b>AI Engineering:</b> RAG Pipelines, FAISS Vector Indexing, Groq &amp; LLaMA 3.3</li>
+        <li>🛠️ <b>Software Craft:</b> Modular Python Architecture, Streamlit Dashboards, Git Discipline</li>
+        <li>📍 <b>Location:</b> Multan, Punjab, Pakistan (<code>30.1575° N, 71.5249° E</code>)</li>
       </ul>
     </td>
-    <td width="33%" valign="top">
-      <h4>💻 Software Foundations</h4>
-      <ul>
-        <li><b>Python Mastery:</b> Object-oriented architecture, modular package design, and asynchronous patterns.</li>
-        <li><b>CS Foundations:</b> Data Structures, Algorithms, and computational complexity (C++ &amp; Python).</li>
-        <li><b>System Hygiene:</b> Git version control, branch hygiene, and clean documentation.</li>
-      </ul>
+  </tr>
+</table>
+
+<br />
+
+<div align="center">
+  <img src="./assets/about-life.svg?v=2" alt="Academic and AI Dimensions" width="100%" />
+</div>
+
+<br />
+
+---
+
+<!-- ========================================== -->
+<!-- 03 // FEATURED PROJECTS (VISUAL CARDS)     -->
+<!-- ========================================== -->
+
+## 💡 02 // Featured Projects
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎓 <a href="https://github.com/m-hassan-iqbal/StudyRAG_AI">StudyRAG AI</a></h3>
+      <p><b>Subject-Aware University Learning Assistant</b></p>
+      <p>
+        An isolated RAG application preventing cross-course hallucination. Ingests PDFs &amp; DOCX, provides grounded answers with exact slide citations, and generates timed 10-MCQ quizzes.
+      </p>
+      <p>
+        <code>Python</code> • <code>Streamlit</code> • <code>FAISS</code> • <code>MiniLM</code> • <code>Groq LLaMA 3.3</code>
+      </p>
+      <p>
+        <a href="https://study-rag-ai.streamlit.app/">
+          <img src="https://img.shields.io/badge/Live_Demo-Streamlit_Cloud-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Live Demo" />
+        </a>
+        &nbsp;
+        <a href="https://github.com/m-hassan-iqbal/StudyRAG_AI">
+          <img src="https://img.shields.io/badge/Source_Code-GitHub-247BFF?style=flat-square&logo=github&logoColor=white" alt="Source Code" />
+        </a>
+      </p>
     </td>
-    <td width="33%" valign="top">
-      <h4>🚀 Practical Deployment</h4>
-      <ul>
-        <li><b>Application UI:</b> Production-ready interactive dashboards via Streamlit.</li>
-        <li><b>Data Integrity:</b> SHA-256 deduplication and metadata extraction pipelines.</li>
-        <li><b>Future Roadmap:</b> Agentic workflows (LangGraph / CrewAI) and fine-tuning techniques.</li>
-      </ul>
+    <td width="50%" valign="top">
+      <h3>⚡ <a href="https://github.com/m-hassan-iqbal/AI_Resume_Analyzer">AI Resume Analyzer</a></h3>
+      <p><b>ATS Optimization &amp; Document Intelligence</b></p>
+      <p>
+        Production-ready parser that scores resumes against ATS standards, checks keyword density, evaluates structural hygiene, and delivers actionable improvement metrics.
+      </p>
+      <p>
+        <code>Python</code> • <code>Streamlit</code> • <code>pypdf</code> • <code>python-docx</code> • <code>RegEx</code>
+      </p>
+      <p>
+        <a href="https://m-hassan-iqbal-ai-resume-analyzer-app-zmheiv.streamlit.app/">
+          <img src="https://img.shields.io/badge/Live_Demo-Streamlit_Cloud-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Live Demo" />
+        </a>
+        &nbsp;
+        <a href="https://github.com/m-hassan-iqbal/AI_Resume_Analyzer">
+          <img src="https://img.shields.io/badge/Source_Code-GitHub-247BFF?style=flat-square&logo=github&logoColor=white" alt="Source Code" />
+        </a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🧭 <a href="https://medicompass-ai.streamlit.app/">MediCompass AI</a> <sub><code>[Active Version Upgrade]</code></sub></h3>
+      <p>
+        AI study intelligence platform engineered for Pakistani medical entrance-test aspirants (MDCAT &amp; NUMS) with syllabus-grounded concept review.
+      </p>
+      <p>
+        <a href="https://medicompass-ai.streamlit.app/">
+          <img src="https://img.shields.io/badge/Live_Platform-medicompass--ai.streamlit.app-00D2FF?style=flat-square&logo=streamlit&logoColor=white" alt="Live App" />
+        </a>
+      </p>
     </td>
   </tr>
 </table>
@@ -100,137 +144,63 @@ My roadmap is focused on deliberate technical mastery across foundational and mo
 ---
 
 <!-- ========================================== -->
-<!-- 04 // FEATURED PROJECTS                    -->
+<!-- 04 // TECHNOLOGY UNIVERSE                  -->
 <!-- ========================================== -->
 
-## 💡 03 // Featured Projects
-
-Here are selected projects demonstrating my focus on grounded AI, document ingestion, and applied software engineering:
-
-<br />
-
-### 1. 🎓 [StudyRAG AI — Subject-Aware Academic Learning Assistant](https://github.com/m-hassan-iqbal/StudyRAG_AI)
-
-```
-[Production Ready] • [Subject-Aware RAG] • [FAISS Vector DB] • [Groq LLaMA 3.3]
-```
-
-A modular Retrieval-Augmented Generation application engineered for university students to ingest course materials (PDF, DOCX, TXT) and study through an isolated, strictly grounded AI tutor.
-
-* **Strict Academic Boundary:** Completely isolates knowledge bases by course (e.g., *Data Structures* vs. *Operating Systems*) to eliminate cross-subject knowledge bleed.
-* **Hybrid Retrieval Engine:** Combines dense semantic vector retrieval (70%) with exact token matching (30%) via FAISS `IndexFlatIP` and `sentence-transformers/all-MiniLM-L6-v2`.
-* **Zero-Hallucination Gating:** Confidence threshold gates prevent model fabrication; cites exact document names and page numbers.
-* **Interactive Assessment:** Includes a timed 10-MCQ conceptual quiz generator with automated scoring and topic revision advice.
-* **Tech Stack:** `Python` • `Streamlit` • `Sentence-Transformers` • `FAISS` • `Groq API` • `PyPDF` • `python-docx`
-
-🔗 **Source Repository:** [github.com/m-hassan-iqbal/StudyRAG_AI](https://github.com/m-hassan-iqbal/StudyRAG_AI)  
-🚀 **Live Application:** [study-rag-ai.streamlit.app](https://study-rag-ai.streamlit.app/)
-
-<br />
-
-### 2. ⚡ [AI Resume Analyzer & ATS Optimization Tool](https://github.com/m-hassan-iqbal/AI_Resume_Analyzer)
-
-```
-[Document Intelligence] • [ATS Evaluation] • [RegEx Extraction] • [Streamlit Cloud]
-```
-
-An automated resume analysis platform designed to inspect candidate resumes against modern Applicant Tracking System (ATS) standards.
-
-* **Multi-Format Document Parsing:** Ingests PDF and DOCX files, extracting formatted text while stripping noise and metadata artifacts.
-* **Keyword Density & Section Scoring:** Evaluates resume structure, action verbs, contact hygiene, and technical competency coverage.
-* **Actionable Improvement Metrics:** Generates immediate, structured recommendations to improve formatting and recruiter readability.
-* **Tech Stack:** `Python` • `Streamlit` • `pypdf` • `python-docx` • `Regular Expressions`
-
-🔗 **Source Repository:** [github.com/m-hassan-iqbal/AI_Resume_Analyzer](https://github.com/m-hassan-iqbal/AI_Resume_Analyzer)  
-🚀 **Live Application:** [m-hassan-iqbal-ai-resume-analyzer-app-zmheiv.streamlit.app](https://m-hassan-iqbal-ai-resume-analyzer-app-zmheiv.streamlit.app/)
-
-<br />
-
-### 3. 🧭 [MediCompass AI — Entrance-Test Study Intelligence](https://medicompass-ai.streamlit.app/)
-
-```
-[Under Development] • [Domain-Specific AI] • [MDCAT / NUMS Prep] • [Streamlit]
-```
-
-An AI-powered study intelligence platform built specifically for Pakistani medical entrance-test candidates preparing for competitive exams like MDCAT and NUMS.
-
-* **Domain-Grounded Medical Prep:** Tailored specifically to the national medical syllabus, biological nomenclature, and test patterns.
-* **Conceptual Drilldown:** Assists candidates in testing their comprehension on challenging medical entrance concepts.
-* **Tech Stack:** `Python` • `Streamlit` • `NLP Pipelines`
-
-🚀 **Live Application:** [medicompass-ai.streamlit.app](https://medicompass-ai.streamlit.app/) *(Source code repository currently undergoing version upgrade)*
-
-<br />
-
----
-
-<!-- ========================================== -->
-<!-- 05 // TECHNOLOGY UNIVERSE                  -->
-<!-- ========================================== -->
-
-## 🛠️ 04 // Technology Universe
-
-Every tool and framework in this stack reflects verified, hands-on application in codebases and academic coursework:
+## 🛠️ 03 // Technology Universe
 
 <div align="center">
-  <img src="./assets/stack.svg?v=1" alt="Muhammad Hassan Iqbal - Verified Technology Universe" width="100%" />
+  <img src="./assets/stack.svg?v=2" alt="Verified Technology Universe" width="100%" />
 </div>
 
 <br />
 
-| Layer | Verified Technologies &amp; Tools |
-| :--- | :--- |
-| **Languages** | Python 3.10+, C / C++ (Coursework &amp; Algorithms), Bash / Shell Scripting |
-| **AI &amp; Embeddings** | Sentence-Transformers (`all-MiniLM-L6-v2`), PyTorch (Tensors/Math), NumPy |
-| **Vector &amp; Retrieval** | FAISS (`IndexFlatIP`), Cosine Similarity Metrics, Sliding-Window Chunking |
-| **LLMs &amp; Inference** | Groq Cloud API, Meta LLaMA 3.3 (70B Versatile), System Prompt Engineering |
-| **Document Processing** | PyPDF, python-docx, SHA-256 Hashing &amp; Deduplication |
-| **UI &amp; Cloud Deployment** | Streamlit, Streamlit Community Cloud, GitHub Actions (CI) |
-| **Development Environment**| Git, GitHub, VS Code, Linux / WSL |
-
-<br />
-
----
-
-<!-- ========================================== -->
-<!-- 06 // DEVELOPER IDENTITY DOSSIER           -->
-<!-- ========================================== -->
-
-## 🪪 05 // Developer Identity Dossier
-
+<!-- Animated / Visual Skill Badges -->
 <div align="center">
-  <img src="./assets/id-dashboard.svg?v=1" alt="Muhammad Hassan Iqbal - Developer Identity Card" width="100%" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/FAISS_Vector_DB-008080?style=for-the-badge&logo=databricks&logoColor=white" alt="FAISS" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Groq_API-F55036?style=for-the-badge&logo=fastapi&logoColor=white" alt="Groq" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
 </div>
 
 <br />
 
-```yaml
-Identity:
-  Full Name: "Muhammad Hassan Iqbal"
-  Location: "Multan, Punjab, Pakistan (30.1575° N, 71.5249° E)"
-  Academic Track: "Bachelor of Science in Computer Science (BSCS)"
-  University: "University of Education, Multan Campus, Pakistan"
-  Current Career Direction: "Aspiring AI Engineer"
-  Primary Languages: "Python, C++"
-  Focus Domains: "Retrieval-Augmented Generation (RAG), Agentic Systems, Vector Search"
-  Repository Portfolio: "https://github.com/m-hassan-iqbal"
-```
+---
+
+<!-- ========================================== -->
+<!-- 05 // DEVELOPER IDENTITY CARD              -->
+<!-- ========================================== -->
+
+## 🪪 04 // Identity Dossier
+
+<div align="center">
+  <img src="./assets/id-dashboard.svg?v=2" alt="Developer ID Card" width="100%" />
+</div>
 
 <br />
 
 ---
 
 <!-- ========================================== -->
-<!-- 07 // GITHUB ACTIVITY & COMMITMENT         -->
+<!-- 06 // GITHUB STREAK & CONSISTENCY          -->
 <!-- ========================================== -->
 
-## 📊 06 // GitHub Activity & Consistency
-
-> *"I treat my learning roadmap like a disciplined mission, building one project and one commit at a time."*
+## 📊 05 // GitHub Activity
 
 <div align="center">
   <a href="https://github.com/m-hassan-iqbal">
-    <img src="https://streak-stats.demolab.com?user=m-hassan-iqbal&locale=en&mode=daily&theme=tokyonight&hide_border=false&border_radius=8&background=0A1020&ring=247BFF&fire=FF354F&currStreakNum=F4F6FA&sideNums=A4B0C5&currStreakLabel=247BFF" height="195" alt="Muhammad Hassan Iqbal's GitHub Streak" />
+    <img src="https://streak-stats.demolab.com?user=m-hassan-iqbal&locale=en&mode=daily&theme=tokyonight&hide_border=false&border_radius=8&background=0A1020&ring=247BFF&fire=FF354F&currStreakNum=F4F6FA&sideNums=A4B0C5&currStreakLabel=247BFF" height="195" alt="GitHub Streak" />
   </a>
 </div>
 
@@ -239,46 +209,52 @@ Identity:
 ---
 
 <!-- ========================================== -->
-<!-- 08 // CONNECT & TRANSMISSION               -->
+<!-- 07 // INTERACTIVE CONNECT SECTION          -->
 <!-- ========================================== -->
 
-## 📡 07 // Let's Connect
+## 📡 06 // Let's Connect
 
-Whether you want to discuss practical RAG architectures, collaborate on beginner-friendly open-source AI projects, or exchange notes on computer science coursework, my inbox is always open:
-
-<div align="center">
-  <img src="./assets/connect.svg?v=1" alt="Connect with Muhammad Hassan Iqbal" width="100%" />
-</div>
-
-<br />
-
-<div align="center">
-
-  [![GitHub](https://img.shields.io/badge/GitHub-m--hassan--iqbal-0A1020?style=for-the-badge&logo=github&logoColor=white&labelColor=070B16)](https://github.com/m-hassan-iqbal)
-  &nbsp;
-  [![Email](https://img.shields.io/badge/Email-infoohashmi%40gmail.com-0A1020?style=for-the-badge&logo=gmail&logoColor=FF354F&labelColor=070B16)](mailto:infoohashmi@gmail.com)
-  &nbsp;
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A1020?style=for-the-badge&logo=linkedin&logoColor=247BFF&labelColor=070B16)](https://linkedin.com/in/YOUR-LINKEDIN-HANDLE)
-
-</div>
-
-<br />
-
-> [!NOTE]
-> *If you're connecting via LinkedIn, update the link above with your exact public profile slug once confirmed.*
+<table>
+  <tr>
+    <td width="35%" align="center" valign="bottom">
+      <img src="./assets/right_pointing.png?v=2" width="240" alt="Hassan pointing right to contact links" />
+    </td>
+    <td width="65%" valign="middle">
+      <h3>🚀 Connect &amp; Collaborate</h3>
+      <p>
+        Whether you want to discuss practical RAG architectures, collaborate on beginner-friendly AI tools, or exchange ideas:
+      </p>
+      <p>
+        <a href="https://github.com/m-hassan-iqbal">
+          <img src="https://img.shields.io/badge/GitHub-m--hassan--iqbal-247BFF?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+        </a>
+      </p>
+      <p>
+        <a href="mailto:infoohashmi@gmail.com">
+          <img src="https://img.shields.io/badge/Direct_Email-infoohashmi%40gmail.com-FF354F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+        </a>
+      </p>
+      <p>
+        <a href="https://linkedin.com/in/YOUR-LINKEDIN-HANDLE">
+          <img src="https://img.shields.io/badge/LinkedIn-Connect-00D2FF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+        </a>
+      </p>
+    </td>
+  </tr>
+</table>
 
 <br />
 
 ---
 
 <!-- ========================================== -->
-<!-- 09 // CLOSING BRANDED FOOTER               -->
+<!-- 08 // CLOSING BRANDED FOOTER               -->
 <!-- ========================================== -->
 
 <div align="center">
 
   <p>
-    <sub>Designed with high precision for <b>Muhammad Hassan Iqbal</b> &bull; Built with Python, Vector Mathematics &amp; Clean Code</sub>
+    <sub>Designed for <b>Muhammad Hassan Iqbal</b> &bull; Built with Python, Vector Intelligence &amp; Clean Architecture</sub>
   </p>
   <p>
     <b>2026 &bull; University of Education, Multan &bull; Multan, Pakistan</b>
