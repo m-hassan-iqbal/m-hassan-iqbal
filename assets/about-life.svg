@@ -105,7 +105,7 @@
 
     <!-- Bottom Tag -->
     <rect x="20" y="160" width="138" height="20" rx="4" fill="#0A1020" stroke="#1E2D4A" stroke-width="0.8"/>
-    <text x="28" y="174" fill="#FF354F" font-size="10" font-weight="600" class="font-mono">Applied GenAI &bull; LLMs</text>
+    <text x="28" y="174" fill="#FF354F" font-size="10" font-weight="600" class="font-mono">Applied GenAI • LLMs</text>
   </g>
 
   <!-- CARD 3: PRACTICAL SOFTWARE CRAFT -->
@@ -135,6 +135,6 @@
 
     <!-- Bottom Tag -->
     <rect x="20" y="160" width="138" height="20" rx="4" fill="#0A1020" stroke="#1E2D4A" stroke-width="0.8"/>
-    <text x="28" y="174" fill="#00D2FF" font-size="10" font-weight="600" class="font-mono">Python &bull; Streamlit Cloud</text>
+    <text x="28" y="174" fill="#00D2FF" font-size="10" font-weight="600" class="font-mono">Python • Streamlit Cloud</text>
   </g>
 </svg>
