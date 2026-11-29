@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 84" width="100%" height="100%">
+  <defs>
+    <linearGradient id="em-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A0D15"/>
+      <stop offset="50%" stop-color="#0A1020"/>
+      <stop offset="100%" stop-color="#070B16"/>
+    </linearGradient>
+    <linearGradient id="em-border" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF354F" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#1E2D4A" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#FF758C" stop-opacity="0.6"/>
+    </linearGradient>
+    <pattern id="em-grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="0.6" fill="#1E2D4A" fill-opacity="0.3"/>
+    </pattern>
+  </defs>
+  <style>
+    .font-sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .font-mono { font-family: 'SF Mono', Consolas, 'Liberation Mono', Menlo, Courier, monospace; }
+  </style>
+
+  <!-- Container -->
+  <rect width="400" height="84" rx="12" fill="url(#em-bg)" stroke="url(#em-border)" stroke-width="1.2"/>
+  <rect width="400" height="84" rx="12" fill="url(#em-grid)"/>
+
+  <!-- Left Icon Frame -->
+  <g transform="translate(18, 18)">
+    <rect width="48" height="48" rx="10" fill="#070B16" stroke="#FF354F" stroke-width="1.2"/>
+    <!-- Email Icon -->
+    <rect x="13" y="16" width="22" height="16" rx="2" fill="none" stroke="#FF354F" stroke-width="1.8"/>
+    <path d="M 13 18 L 24 26 L 35 18" fill="none" stroke="#FF354F" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+
+  <!-- Middle Details -->
+  <g transform="translate(80, 24)">
+    <text x="0" y="16" fill="#F4F6FA" font-size="15" font-weight="700" class="font-sans">Direct Email</text>
+    <text x="0" y="34" fill="#FF354F" font-size="12" font-weight="600" class="font-mono">infoohashmi@gmail.com</text>
+  </g>
+
+  <!-- Right Action Pill -->
+  <g transform="translate(305, 28)">
+    <rect width="78" height="28" rx="6" fill="#1A0D15" stroke="#FF354F" stroke-width="0.8"/>
+    <text x="39" y="18" fill="#F4F6FA" font-size="10" font-weight="700" text-anchor="middle" class="font-mono">MESSAGE →</text>
+  </g>
+</svg>

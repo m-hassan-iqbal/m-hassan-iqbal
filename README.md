@@ -4,14 +4,14 @@
   <!-- 01 // ANIMATED HERO BANNER                 -->
   <!-- ========================================== -->
   <a href="https://github.com/m-hassan-iqbal">
-    <img src="./assets/hero-animated.gif?v=3" alt="Muhammad Hassan Iqbal - Animated AI Engineer Banner" width="100%" />
+    <img src="./assets/hero-animated.gif?v=4" alt="Muhammad Hassan Iqbal - Animated AI Engineer Banner" width="100%" />
   </a>
 
   <br /><br />
 
   <!-- Animated Typing Headline -->
   <a href="https://github.com/m-hassan-iqbal">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2500&pause=800&color=247BFF&center=true&vCenter=true&width=620&lines=BSCS+Student+%40+University+of+Education%2C+Multan;Aspiring+AI+Engineer+%7C+Python+%26+Generative+AI;Building+Subject-Aware+RAG+%26+Agentic+Workflows;Grounded+Vector+Retrieval+%26+Clean+Code" alt="Animated Typing Headline" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2500&pause=800&color=247BFF&center=true&vCenter=true&width=620&lines=BSCS+Student+%40+University+of+Education%2C+Multan;Aspiring+AI+Engineer+%7C+Python+%26+Generative+AI;Building+Agentic+Workflows+%26+Grounded+RAG+Systems;Multan%2C+Pakistan" alt="Animated Typing Headline" />
   </a>
 
   <br /><br />
@@ -25,11 +25,11 @@
   </a>
   &nbsp;
   <a href="https://github.com/m-hassan-iqbal">
-    <img src="https://img.shields.io/badge/Focus-RAG%20%26%20Agents-0A1020?style=for-the-badge&logo=fastapi&logoColor=FF354F&labelColor=070B16" alt="Focus: RAG and Agents" />
+    <img src="https://img.shields.io/badge/Focus-GenAI%20%7C%20Agentic%20AI%20%7C%20RAG-0A1020?style=for-the-badge&logo=fastapi&logoColor=FF354F&labelColor=070B16" alt="Focus: GenAI | Agentic AI | RAG" />
   </a>
   &nbsp;
   <a href="mailto:infoohashmi@gmail.com">
-    <img src="https://img.shields.io/badge/Location-Multan%2C%20PK-0A1020?style=for-the-badge&logo=google-maps&logoColor=00D2FF&labelColor=070B16" alt="Location Multan" />
+    <img src="https://img.shields.io/badge/Location-Multan%2C%20Pakistan-0A1020?style=for-the-badge&logo=google-maps&logoColor=00D2FF&labelColor=070B16" alt="Location Multan" />
   </a>
 
 </div>
@@ -46,13 +46,13 @@
 
 <table>
   <tr>
-    <td width="30%" align="center" valign="middle">
-      <img src="./assets/profile.png?v=3" width="220" style="border-radius: 18px;" alt="Muhammad Hassan Iqbal" />
+    <td width="28%" align="center" valign="middle">
+      <img src="./assets/profile.png?v=4" width="210" style="border-radius: 18px; border: 2px solid #1E2D4A;" alt="Muhammad Hassan Iqbal" />
       <br /><br />
       <b>Muhammad Hassan Iqbal</b><br />
       <sub><code>Aspiring AI Engineer</code></sub>
     </td>
-    <td width="70%" valign="middle">
+    <td width="72%" valign="middle">
       <h3>⚡ Professional Profile</h3>
       <table width="100%">
         <tr>
@@ -60,16 +60,20 @@
           <td><b>BS Computer Science</b> (Undergraduate)<br />University of Education, Multan Campus</td>
         </tr>
         <tr>
-          <td>🎯 <b>Career Focus</b></td>
-          <td><b>Aspiring AI Engineer</b><br />Retrieval-Augmented Generation (RAG) • Agentic AI • Vector Search</td>
+          <td>🎯 <b>Career Vector</b></td>
+          <td><b>Aspiring AI Engineer</b></td>
+        </tr>
+        <tr>
+          <td>🧠 <b>Specialization</b></td>
+          <td><b>GenAI</b> &bull; <b>Agentic AI</b> &bull; <b>RAG</b></td>
         </tr>
         <tr>
           <td>💻 <b>Core Stack</b></td>
-          <td><code>Python</code> • <code>C++</code> • <code>FAISS</code> • <code>Streamlit</code> • <code>Groq LLaMA 3.3</code> • <code>Git</code></td>
+          <td><code>Python</code> &bull; <code>C++</code> &bull; <code>Streamlit</code> &bull; <code>Git</code></td>
         </tr>
         <tr>
           <td>📍 <b>Location</b></td>
-          <td>Multan, Punjab, Pakistan (<code>30.1575° N, 71.5249° E</code>)</td>
+          <td>Multan, Pakistan</td>
         </tr>
       </table>
     </td>
@@ -78,78 +82,25 @@
 
 <br />
 
-<div align="center">
-  <img src="./assets/about-life.svg?v=3" alt="Academic & AI Dimensions" width="100%" />
-</div>
-
-<br />
-
 ---
 
 <!-- ========================================== -->
-<!-- 03 // DEVELOPER IDENTITY PASSPORT          -->
+<!-- 03 // GITHUB ACTIVITY & STREAK ANIMATION   -->
 <!-- ========================================== -->
 
-## 🪪 02 // Developer Identity Passport
+## 📊 02 // GitHub Activity & Consistency
 
-<div align="center">
-  <img src="./assets/id-dashboard.svg?v=3" alt="Developer ID Card" width="100%" />
-</div>
-
-<br />
-
----
-
-<!-- ========================================== -->
-<!-- 04 // GITHUB ACTIVITY & CONSISTENCY        -->
-<!-- ========================================== -->
-
-## 📊 03 // GitHub Activity
-
-<div align="center">
-  <a href="https://github.com/m-hassan-iqbal">
-    <img src="https://streak-stats.demolab.com?user=m-hassan-iqbal&locale=en&mode=daily&theme=tokyonight&hide_border=false&border_radius=8&background=0A1020&ring=247BFF&fire=FF354F&currStreakNum=F4F6FA&sideNums=A4B0C5&currStreakLabel=247BFF" height="195" alt="GitHub Streak" />
-  </a>
-</div>
-
-<br />
-
----
-
-<!-- ========================================== -->
-<!-- 05 // LET'S CONNECT & TRANSMISSION         -->
-<!-- ========================================== -->
-
-## 📡 04 // Let's Connect
-
-<div align="center">
-  <img src="./assets/connect.svg?v=3" alt="Transmission & Network Hub" width="100%" />
-</div>
-
-<br />
-
-<div align="center">
-
-  <a href="https://github.com/m-hassan-iqbal">
-    <img src="https://img.shields.io/badge/GitHub-m--hassan--iqbal-247BFF?style=for-the-badge&logo=github&logoColor=white&labelColor=070B16" alt="GitHub" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="mailto:infoohashmi@gmail.com">
-    <img src="https://img.shields.io/badge/Direct_Email-infoohashmi%40gmail.com-FF354F?style=for-the-badge&logo=gmail&logoColor=white&labelColor=070B16" alt="Direct Email" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://linkedin.com/in/YOUR-LINKEDIN-HANDLE">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-00D2FF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=070B16" alt="LinkedIn" />
-  </a>
-
-</div>
-
-<br />
-
-<table align="center" width="80%">
+<table width="100%">
   <tr>
-    <td align="center">
-      <b>Open for Collaboration:</b> Practical RAG Pipelines &bull; Applied AI Projects &bull; Open-Source Python &bull; CS Coursework
+    <td width="50%" align="center" valign="middle">
+      <a href="https://github.com/m-hassan-iqbal">
+        <img src="https://streak-stats.demolab.com/?user=m-hassan-iqbal&theme=tokyonight&hide_border=false&border_radius=10&background=0A1020&ring=247BFF&fire=FF354F&currStreakNum=F4F6FA&sideNums=A4B0C5&currStreakLabel=247BFF" width="100%" alt="GitHub Streak Stats" />
+      </a>
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <a href="https://github.com/m-hassan-iqbal">
+        <img src="https://github-readme-stats.vercel.app/api?username=m-hassan-iqbal&show_icons=true&theme=tokyonight&hide_border=false&border_radius=10&bg_color=0A1020&title_color=247BFF&icon_color=FF354F&text_color=A4B0C5" width="100%" alt="GitHub Profile Stats" />
+      </a>
     </td>
   </tr>
 </table>
@@ -159,16 +110,46 @@
 ---
 
 <!-- ========================================== -->
-<!-- 06 // CLOSING BRANDED FOOTER               -->
+<!-- 04 // LET'S CONNECT (CLICKABLE BACKGROUNDS)-->
+<!-- ========================================== -->
+
+## 📡 03 // Let's Connect
+
+<table width="100%">
+  <tr>
+    <td width="33%" align="center" valign="middle">
+      <a href="https://github.com/m-hassan-iqbal" target="_blank">
+        <img src="./assets/card-github.svg?v=4" width="100%" alt="GitHub Profile" />
+      </a>
+    </td>
+    <td width="33%" align="center" valign="middle">
+      <a href="mailto:infoohashmi@gmail.com">
+        <img src="./assets/card-email.svg?v=4" width="100%" alt="Direct Email" />
+      </a>
+    </td>
+    <td width="33%" align="center" valign="middle">
+      <a href="https://linkedin.com/in/m-hassan-iqbal" target="_blank">
+        <img src="./assets/card-linkedin.svg?v=4" width="100%" alt="LinkedIn Network" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<br />
+
+---
+
+<!-- ========================================== -->
+<!-- 05 // CLOSING BRANDED FOOTER               -->
 <!-- ========================================== -->
 
 <div align="center">
 
   <p>
-    <sub>Designed for <b>Muhammad Hassan Iqbal</b> &bull; Built with Python, Vector Intelligence &amp; Clean Architecture</sub>
+    <sub>Designed for <b>Muhammad Hassan Iqbal</b> &bull; Built with Python, GenAI &amp; Clean Architecture</sub>
   </p>
   <p>
-    <b>2026 &bull; University of Education, Multan &bull; Multan, Pakistan</b>
+    <b>2026 &bull; University of Education &bull; Multan, Pakistan</b>
   </p>
 
 </div>
