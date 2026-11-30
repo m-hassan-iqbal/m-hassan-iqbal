@@ -4,7 +4,7 @@
   <!-- HERO BANNER                                -->
   <!-- ========================================== -->
   <a href="https://github.com/m-hassan-iqbal">
-    <img src="./assets/hero-animated.gif?v=7" alt="Muhammad Hassan Iqbal - Animated AI Engineer Banner" width="100%" />
+    <img src="./assets/hero-animated.gif?v=8" alt="Muhammad Hassan Iqbal - Animated AI Engineer Banner" width="100%" />
   </a>
 
   <br /><br />
@@ -44,9 +44,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/m-hassan-iqbal/m-hassan-iqbal/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/m-hassan-iqbal/m-hassan-iqbal/output/github-contribution-grid-snake.svg">
-    <img src="./assets/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake Animation" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-contribution-grid-snake-dark.svg?v=8">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github-contribution-grid-snake.svg?v=8">
+    <img src="./assets/github-contribution-grid-snake-dark.svg?v=8" alt="GitHub Contribution Snake Animation" width="100%" />
   </picture>
 </div>
 
@@ -85,17 +85,17 @@
   <tr>
     <td width="33%" align="center" valign="middle" style="padding: 6px;">
       <a href="https://github.com/m-hassan-iqbal" target="_blank">
-        <img src="./assets/card-github.svg?v=7" width="100%" alt="GitHub Profile" />
+        <img src="./assets/card-github.svg?v=8" width="100%" alt="GitHub Profile" />
       </a>
     </td>
     <td width="33%" align="center" valign="middle" style="padding: 6px;">
       <a href="mailto:infoohashmi@gmail.com">
-        <img src="./assets/card-email.svg?v=7" width="100%" alt="Direct Email" />
+        <img src="./assets/card-email.svg?v=8" width="100%" alt="Direct Email" />
       </a>
     </td>
     <td width="33%" align="center" valign="middle" style="padding: 6px;">
       <a href="https://www.linkedin.com/in/m-hassan-iqbal-/" target="_blank">
-        <img src="./assets/card-linkedin.svg?v=7" width="100%" alt="LinkedIn Network" />
+        <img src="./assets/card-linkedin.svg?v=8" width="100%" alt="LinkedIn Network" />
       </a>
     </td>
   </tr>
@@ -104,7 +104,7 @@
 <br />
 
 <div align="center">
-  <img src="./assets/collaboration-banner.svg?v=7" width="100%" alt="Open for Collaboration" />
+  <img src="./assets/collaboration-banner.svg?v=8" width="100%" alt="Open for Collaboration" />
 </div>
 
 <br />
