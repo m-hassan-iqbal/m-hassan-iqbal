@@ -67,7 +67,7 @@
     </td>
     <td width="50%" align="center" valign="middle">
       <a href="https://github.com/m-hassan-iqbal">
-        <img src="https://github-readme-stats.vercel.app/api?username=m-hassan-iqbal&show_icons=true&theme=tokyonight&hide_border=false&border_radius=10&bg_color=0A1020&title_color=247BFF&icon_color=FF354F&text_color=A4B0C5" width="100%" alt="GitHub Profile Stats" />
+        <img src="./assets/github-stats.svg" width="100%" alt="GitHub Profile Stats" />
       </a>
     </td>
   </tr>
